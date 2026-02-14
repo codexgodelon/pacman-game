@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>吃豆人游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>吃豆人游戏</h1>
+        <div class="game-info">
+            <div>分数: <span id="score">0</span></div>
+            <div>生命: <span id="lives">3</span></div>
+        </div>
+        <canvas id="gameCanvas" width="560" height="560"></canvas>
+        <div class="controls">
+            <p>使用方向键 ↑↓←→ 控制吃豆人</p>
+            <button id="startBtn">开始游戏</button>
+            <button id="restartBtn">重新开始</button>
+        </div>
+        <div id="gameOver" class="game-over hidden">
+            <h2 id="gameOverText">游戏结束</h2>
+            <p>最终分数: <span id="finalScore">0</span></p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
